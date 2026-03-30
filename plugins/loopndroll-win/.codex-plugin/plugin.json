@@ -1,0 +1,42 @@
+{
+  "name": "loopndroll-win",
+  "version": "0.1.0",
+  "description": "Install and manage the Windows Loopndroll stop-hook workflow for Codex.",
+  "author": {
+    "name": "Rafael",
+    "email": "rafael@example.com",
+    "url": "https://github.com/rafaelvonhellmann"
+  },
+  "homepage": "https://github.com/rafaelvonhellmann/Loophole",
+  "repository": "https://github.com/rafaelvonhellmann/Loophole.git",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "hooks",
+    "windows",
+    "automation",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Loopndroll Win",
+    "shortDescription": "Install and control Codex stop-hook looping on Windows",
+    "longDescription": "Wraps the Loopndroll Win PowerShell tool so you can install, enable, disable, and understand Codex stop-hook continuation behavior from a repo-local plugin.",
+    "developerName": "Rafael",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/rafaelvonhellmann/Loophole",
+    "privacyPolicyURL": "https://github.com/rafaelvonhellmann/Loophole",
+    "termsOfServiceURL": "https://github.com/rafaelvonhellmann/Loophole",
+    "defaultPrompt": [
+      "Install Loopndroll Win on this computer",
+      "Turn Loopndroll Win on and show me the current status",
+      "Explain how Loopndroll Win works on Windows"
+    ],
+    "screenshots": [],
+    "brandColor": "#C4622C"
+  }
+}

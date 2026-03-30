@@ -1,0 +1,20 @@
+{
+  "name": "rafaelvonhellmann-local",
+  "interface": {
+    "displayName": "Rafael Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "loopndroll-win",
+      "source": {
+        "source": "local",
+        "path": "./plugins/loopndroll-win"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
